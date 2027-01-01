@@ -2,6 +2,10 @@
 
 Compact SHA-256 folder snapshots to reveal added, missing, modified and uniquely relocated files without storing file contents.
 
+[![More free tools](https://img.shields.io/badge/More%20free%20tools-itstudiosoft.com-2678dd?style=for-the-badge)](https://itstudiosoft.com)
+
+Made by **IT Studio Soft**. Want ready-to-use apps for your business? See our programs at [itstudiosoft.com](https://itstudiosoft.com).
+
 ![Screenshot](docs/screenshot.png)
 
 ## Features
